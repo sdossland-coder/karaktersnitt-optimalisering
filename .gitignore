@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+
+# DBH-rådata-cache (hentes på nytt ved behov)
+cache/
+
+# Genererte planer
+plan.xlsx
+plan.csv
+karakterplan.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

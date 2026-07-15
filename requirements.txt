@@ -1,0 +1,8 @@
+requests==2.32.3
+pandas==2.2.3
+pulp==2.9.0
+rich==13.9.4
+streamlit==1.40.2
+pytest==8.3.4
+pyarrow==18.1.0
+openpyxl==3.1.5
